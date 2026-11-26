@@ -1,2 +1,6 @@
 edit 1
+<<<<<<< HEAD
 edit 3
+=======
+edit 2
+>>>>>>> f570897 (save local changes to app.txt)
